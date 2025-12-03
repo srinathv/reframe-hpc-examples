@@ -1,0 +1,27 @@
+# ReFrame
+*.log
+*.pyc
+__pycache__/
+.reframe/
+stage/
+output/
+reports/
+
+# Python
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+*.o
+*.so
+*.a
+*.out
